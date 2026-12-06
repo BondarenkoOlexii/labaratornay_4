@@ -1,0 +1,92 @@
+/* Сторінка розкладу (schedule.html). Підключати ПІСЛЯ style.css — використовує його змінні. */
+.schedule-page { padding-top: 30px; padding-bottom: 55px; }
+
+.schedule-head {
+  padding: clamp(24px, 4vw, 38px);
+  margin-bottom: 22px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: linear-gradient(120deg, #351318, var(--surface));
+}
+.schedule-head h1 { margin: 9px 0 10px; color: var(--gold); font-size: clamp(30px, 5vw, 46px); }
+.schedule-head p { max-width: 640px; margin: 0; color: #e2ddd6; }
+
+.filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.filter-label { width: 100%; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+
+.chip {
+  color: var(--muted);
+  cursor: pointer;
+  padding: 9px 15px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 13px;
+  font-weight: 700;
+  transition: .2s;
+}
+.chip:hover { color: var(--text); border-color: var(--gold); }
+.chip:focus-visible, .time-chip:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.chip[aria-pressed="true"], .time-chip[aria-pressed="true"] {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #211b13;
+}
+
+.session-list { display: grid; gap: 14px; margin-top: 22px; }
+.session-card {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 18px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: .22s;
+}
+.session-card:hover { border-color: var(--gold); }
+.session-poster {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 3;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #482027, var(--surface-light) 80%);
+  color: var(--gold);
+  font-size: 30px;
+}
+.session-info h3 { margin: 0 0 6px; color: var(--gold); font-size: 22px; }
+.session-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 12px; color: var(--muted); font-size: 13px; }
+.session-meta i { margin-right: 6px; color: var(--gold); }
+.age-badge {
+  padding: 0 7px;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  color: var(--gold);
+}
+
+.times { display: flex; flex-wrap: wrap; gap: 8px; }
+.time-chip {
+  color: var(--text);
+  cursor: pointer;
+  padding: 7px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface-light);
+  font-size: 16px;
+  letter-spacing: .5px;
+  transition: .2s;
+}
+.time-chip:hover:not(:disabled) { border-color: var(--gold); transform: translateY(-2px); }
+.time-chip:disabled { opacity: .35; cursor: not-allowed; text-decoration: line-through; }
+
+.empty-state { padding: 28px; text-align: center; color: var(--muted); border: 1px dashed var(--border); border-radius: 10px; }
+
+@media (max-width: 560px) {
+  .session-card { grid-template-columns: 68px minmax(0, 1fr); gap: 12px; padding: 12px; }
+  .session-poster { font-size: 22px; }
+  .session-info h3 { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chip, .time-chip, .session-card { transition: none; }
+}

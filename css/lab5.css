@@ -1,0 +1,51 @@
+/* ЛР №5 — доповнення до style.css (підключати ПІСЛЯ нього).
+   Локальний шрифт CinemaSerif уже оголошений у style.css через @font-face,
+   тому тут його не дублюємо. Тут: Google-шрифт Oswald, анімація іконок і SVG-емблема. */
+
+/* Google-шрифт Oswald (підключається <link> у <head>) — кнопки, мітки та акценти */
+.eyebrow,
+.hall-tag,
+.age-badge,
+.chip,
+.time-chip,
+.filter-label,
+.visit-banner .btn,
+.cinema-hero .btn {
+  font-family: "Oswald", "Arial Narrow", Arial, sans-serif;
+  letter-spacing: .5px;
+}
+
+/* Іконки Font Awesome: легка анімація при наведенні */
+.amenity i { transition: transform .25s ease; }
+.amenity:hover i { transform: translateY(-3px) scale(1.1); }
+
+/* SVG-емблема: розмір і колір керуються CSS */
+.svg-showcase {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+  margin-top: 34px;
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: linear-gradient(145deg, #351318, var(--surface));
+  box-shadow: var(--shadow);
+}
+.svg-showcase h2 { color: var(--gold); font-size: clamp(22px, 3vw, 30px); }
+.svg-showcase p { max-width: 60ch; margin: 0; color: var(--muted); }
+.svg-showcase .reel-svg {
+  width: clamp(110px, 20vw, 170px);
+  height: auto;
+  color: var(--gold);
+}
+.reel-ring, .reel-holes { transform-origin: 32px 32px; transition: transform 1.2s ease; }
+.svg-showcase:hover .reel-ring { transform: rotate(-60deg); }
+.svg-showcase:hover .reel-holes { transform: rotate(72deg); }
+
+@media (max-width: 760px) {
+  .svg-showcase { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reel-ring, .reel-holes, .amenity i { transition: none; }
+}
