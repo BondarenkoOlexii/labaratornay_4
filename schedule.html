@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Розклад сеансів кінотеатру «Світ кіно»: обирай день, зал і зручний час.">
+<title>Розклад — Світ кіно</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/shedules_style.css">
+<link rel="stylesheet" href="css/lab5.css">
+<link rel="stylesheet" href="css/schedule.css">
+</head><body>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-icon"><img src="img/logo.svg"></span><span>Світ кіно</span></a>
+    <button class="burger" id="burger" aria-label="Відкрити меню">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a href="index.html#afisha" class="nav-link">Афіша</a></li>
+        <li><a href="index.html#schedule" class="nav-link">Розклад</a></li>
+        <li><a href="index.html#soon" class="nav-link">Скоро</a></li>
+        <li class="has-dropdown">
+          <a href="about.html" class="nav-link active" id="dropToggle">Про нас &#9662;</a>
+        </li>
+      </ul>
+    </nav>
+    <a href="schedule.html" class="btn header-action">Обрати сеанс</a>
+  </div>
+</header>
+
+
+
+<main class="container schedule-page">
+<section class="schedule-head">
+<span class="custom-font">Розклад на тиждень</span>
+<h1 class="custom-font">Обери свій сеанс</h1>
+<p class="custom-font">Вибери день і зал, а потім зручний час. Сеанси, що вже розпочалися, неактивні.</p>
+</section>
+
+<section aria-label="Вибір дня">
+<div class="filter-row" id="dayTabs"><span class="filter-label">День</span><button type="button" class="chip" aria-pressed="true">Пн</button><button type="button" class="chip" aria-pressed="false">Вт</button><button type="button" class="chip" aria-pressed="false">Ср</button><button type="button" class="chip" aria-pressed="false">Чт</button><button type="button" class="chip" aria-pressed="false">Пт</button><button type="button" class="chip" aria-pressed="false">Сб</button><button type="button" class="chip" aria-pressed="false">Нд</button></div>
+</section>
+
+<section class="session-list">
+<article class="session-card">
+<div class="session-poster"><i class="fa-solid fa-film" aria-hidden="true"></i></div>
+<div class="session-info">
+<h3>Нацисти в снігу</h3>
+<div class="session-meta"><span class="age-badge">18+</span><span><i class="fa-solid fa-masks-theater" aria-hidden="true"></i>Жахи</span><span><i class="fa-solid fa-clock" aria-hidden="true"></i>118 хв</span><span><i class="fa-solid fa-film" aria-hidden="true"></i>Великий зал</span></div>
+<div class="times"><button type="button" class="time-chip" aria-pressed="false">12:00</button><button type="button" class="time-chip" aria-pressed="false">15:30</button><button type="button" class="time-chip" aria-pressed="false">17:15</button></div>
+</div>
+</article>
+<article class="session-card">
+<div class="session-poster"><i class="fa-solid fa-film" aria-hidden="true"></i></div>
+<div class="session-info">
+<h3>Психо</h3>
+<div class="session-meta"><span class="age-badge">18+</span><span><i class="fa-solid fa-masks-theater" aria-hidden="true"></i>Жахи</span><span><i class="fa-solid fa-clock" aria-hidden="true"></i>134 хв</span><span><i class="fa-solid fa-film" aria-hidden="true"></i>Великий зал</span></div>
+<div class="times"><button type="button" class="time-chip" aria-pressed="false">14:30</button><button type="button" class="time-chip" aria-pressed="false">16:30</button><button type="button" class="time-chip" aria-pressed="false">18:30</button></div>
+</div>
+</article>
+<article class="session-card">
+<div class="session-poster"><i class="fa-solid fa-couch" aria-hidden="true"></i></div>
+<div class="session-info">
+<h3>Дракула</h3>
+<div class="session-meta"><span class="age-badge">18+</span><span><i class="fa-solid fa-masks-theater" aria-hidden="true"></i>Жахи</span><span><i class="fa-solid fa-clock" aria-hidden="true"></i>105 хв</span><span><i class="fa-solid fa-couch" aria-hidden="true"></i>Комфортний зал</span></div>
+<div class="times"><button type="button" class="time-chip" aria-pressed="false">16:30</button><button type="button" class="time-chip" aria-pressed="false">18:30</button><button type="button" class="time-chip" aria-pressed="false">20:45</button></div>
+</div>
+</article>
+<article class="session-card">
+<div class="session-poster"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+<div class="session-info">
+<h3>Нацисти в снігу</h3>
+<div class="session-meta"><span class="age-badge">18+</span><span><i class="fa-solid fa-masks-theater" aria-hidden="true"></i>Жахи</span><span><i class="fa-solid fa-clock" aria-hidden="true"></i>86 хв</span><span><i class="fa-solid fa-people-group" aria-hidden="true"></i>Сімейний зал</span></div>
+<div class="times"><button type="button" class="time-chip" aria-pressed="false">17:45</button><button type="button" class="time-chip" aria-pressed="false">19:45</button><button type="button" class="time-chip" aria-pressed="false">21:00</button></div>
+</div>
+</article>
+<article class="session-card">
+<div class="session-poster"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+<div class="session-info">
+<h3>Джимперс Крипсер</h3>
+<div class="session-meta"><span class="age-badge">18+</span><span><i class="fa-solid fa-masks-theater" aria-hidden="true"></i>Жахи</span><span><i class="fa-solid fa-clock" aria-hidden="true"></i>98 хв</span><span><i class="fa-solid fa-people-group" aria-hidden="true"></i>Сімейний зал</span></div>
+<div class="times"><button type="button" class="time-chip" aria-pressed="false">19:00</button><button type="button" class="time-chip" aria-pressed="false">21:00</button></div>
+</div>
+</article>
+</section>
+
+<section class="visit-banner"><div><h2>Не знаєш, куди піти?</h2><p>Дізнайся більше про наші зали та комфорт під час сеансу.</p></div><a href="cinema.html" class="btn">Про кінозали</a></section>
+</main>
+
+<footer class="site-footer"><div class="container footer-grid"><div><h3>Світ кіно</h3><p>Твій провідник у світ кінематографа.</p></div><div><h4>Контакти</h4><p>Телефон: +380 (XX) XXX-XX-XX</p><p>Email: info@example.com</p></div><div><h4>Навігація</h4><ul class="footer-links"><li><a href="index.html">Афіша</a></li><li><a href="schedule.html">Розклад</a></li><li><a href="about.html">Про нас</a></li><li><a href="cinema.html">Кінозали</a></li></ul></div></div><div class="container copyright">© 2026 «Світ кіно». Усі права захищено.</div></footer>
+<script src="js/script.js"></script>
+<script src="js/schedule.js"></script>
+</body></html>
